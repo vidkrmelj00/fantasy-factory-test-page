@@ -197,7 +197,7 @@ kjer ustvarjamo fantazijske svetove, nepozabne dogodke in edinstvene izdelke.</p
 </div>
 <div class="team-member">
 <img src="https://via.placeholder.com/200" alt="">
-<h3>Draven Night</h3>
+<h3>IgorTheStari</h3>
 <p>Lead Designer</p>
 </div>
 </div>
